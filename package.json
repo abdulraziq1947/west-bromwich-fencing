@@ -1,0 +1,10 @@
+{
+  "name": "fencing-company-west-bromwich",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build/generate.mjs",
+    "images": "python scripts/process_images.py",
+    "build:all": "npm run images && npm run build"
+  }
+}
